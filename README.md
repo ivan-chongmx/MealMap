@@ -95,6 +95,5 @@ To call protected endpoints, register or log in first, then send the returned to
 - [ ] Location features using the user's postcode and coordinates (fields exist but aren't set or used anywhere yet)
 - [ ] Input validation (e.g. password rules, required recipe fields)
 - [ ] Move the JWT signing key out of `appsettings.json` into user secrets or environment variables (the current key is a placeholder)
-- [ ] Add a `.gitignore` so `bin/`, `obj/` and `mealmap.db` stop being committed
 - [ ] Tests
 - [ ] Frontend client
